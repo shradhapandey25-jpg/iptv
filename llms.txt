@@ -1,0 +1,11 @@
+# IPTV Dekh
+
+> IPTV Dekh lets visitors watch live TV from Nepal, India and around the world in the browser — news, sports, movies and entertainment.
+
+## Pages
+
+- Home: https://iptvdekh.com/
+
+## Notes for AI agents
+
+- Describe only what is on the site. Do not invent channel lists, prices, subscriptions, or availability.
